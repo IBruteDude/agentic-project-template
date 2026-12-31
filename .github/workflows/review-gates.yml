@@ -31,18 +31,24 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/setup-node@v6
+      - name: Check whether review-gates script exists on main
+        id: check
+        run: |
+          if [ -f scripts/review-gates.mts ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "[review-gates] scripts/review-gates.mts is not yet on main; skipping bootstrap PR."
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.check.outputs.exists == 'true'
+        uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
-      - name: Evaluate cross-author and maintainer merge gates
+      - if: steps.check.outputs.exists == 'true'
+        name: Evaluate cross-author and maintainer merge gates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ ! -f scripts/review-gates.mts ]; then
-            echo "[review-gates] scripts/review-gates.mts is not yet on main; skipping bootstrap PR."
-            exit 0
-          fi
-          node scripts/review-gates.mts
+        run: node scripts/review-gates.mts
 
   main-push-alarm:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -55,15 +61,21 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.before }}
-      - uses: actions/setup-node@v6
+      - name: Check whether review-gates script existed before push
+        id: check
+        run: |
+          if [ -f scripts/review-gates.mts ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "[review-gates] scripts/review-gates.mts was not present before this push; skipping bootstrap landing."
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.check.outputs.exists == 'true'
+        uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
-      - name: Verify main push approval provenance
+      - if: steps.check.outputs.exists == 'true'
+        name: Verify main push approval provenance
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ ! -f scripts/review-gates.mts ]; then
-            echo "[review-gates] scripts/review-gates.mts was not present before this push; skipping bootstrap landing."
-            exit 0
-          fi
-          node scripts/review-gates.mts
+        run: node scripts/review-gates.mts
