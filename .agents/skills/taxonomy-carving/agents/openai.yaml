@@ -1,0 +1,5 @@
+interface:
+  display_name: "Taxonomy carving"
+  short_description: "Carve categories, tiers, enums, axes, layers, or partitions via rival cuts"
+policy:
+  allow_implicit_invocation: true

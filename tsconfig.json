@@ -12,8 +12,6 @@
     "types": ["node"]
   },
   "include": [
-    "scripts/**/*.mts",
-    "template/**/*.mts",
-    ".sandcastle/**/*.mts"
+    "scripts/**/*.mts"
   ]
 }

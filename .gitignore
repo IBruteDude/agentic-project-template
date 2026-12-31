@@ -1,8 +1,24 @@
-# template repo itself (not rendered projects)
-node_modules/
+# personal local-only zone (see docs/agents/git-workflow.md: never pushed, never PR'd)
 .scratch/
+
+# Node dependencies
+node_modules/
+
+# secrets: copy .env.example files, never commit real keys
 .env
-# skills tool writes per-agent copies outside .agents/ (tool 1.7.1) — untracked by design
+.env.local
+.env.*.local
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# skills tool writes per-agent copies outside .agents/ — untracked by design
 .claude/
 .codex/
 .copilot/
@@ -14,4 +30,3 @@ node_modules/
 .opencode/
 .windsurf/
 .claude-plugin/
-*.log
