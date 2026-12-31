@@ -1,9 +1,9 @@
-#!/usr/bin/env tsx
+#!/usr/bin/env node
 /**
  * scripts/build-reports-index.mts — regenerate the static index for
  * agent-published HTML reports.
  *
- * Usage: npx tsx scripts/build-reports-index.mts <site-dir>
+ * Usage: node scripts/build-reports-index.mts <site-dir>
  *
  * <site-dir> is a checkout of the orphan `gh-pages` branch. The script scans
  * <site-dir>/reports/<slug>/index.html, extracts each page title, and writes

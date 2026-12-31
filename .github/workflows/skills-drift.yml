@@ -1,0 +1,29 @@
+name: Skills Upstream Check
+
+# Read-only weekly sensor for the agent environment review
+# (docs/agents/environment-review.md holds the checklist and decision
+# record). Runs Saturday 03:00 UTC, shortly before the local review kickoff (Saturday
+# 06:00 local under the UTC+2 assumption). Findings go to the run summary
+# only; this workflow never opens, edits, or labels issues and holds no write
+# permission. The local review session adjudicates findings the same morning
+# and refreshes skills-upstream-snapshot.json in its own approval-gated
+# commit.
+on:
+  schedule:
+    - cron: "0 3 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  skills-upstream-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+      - name: Diff skills-lock.json and skills-upstream-snapshot.json against upstream main
+        run: |
+          node scripts/skills-upstream-snapshot.mts diff --summary "$GITHUB_STEP_SUMMARY"

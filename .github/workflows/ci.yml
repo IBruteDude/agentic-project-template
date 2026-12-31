@@ -2,52 +2,61 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: ["main"]
   pull_request:
-    branches: [main]
+    types: [opened, edited, synchronize, reopened]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}${{ github.event.action == 'edited' && '-meta' || '' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' && github.event.action != 'edited' }}
+
+permissions:
+  contents: read
 
 jobs:
-  typecheck:
-    name: Typecheck & Unit Specs
+  branch-name:
+    if: github.head_ref != '' && github.head_ref != 'main' && (github.event_name != 'pull_request' || github.event.action != 'edited')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate branch name against the lanes
+        env:
+          BRANCH_NAME: ${{ github.head_ref }}
+        run: bash scripts/check_branch_name.sh "$BRANCH_NAME" publish
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: 'npm'
+  pr-body:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse empty or whitespace-only PR body
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if [ -z "$(printf '%s' "$PR_BODY" | tr -d '[:space:]')" ]; then
+            echo "::error::Pull request body must not be empty or whitespace-only."
+            exit 1
+          fi
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Strict typecheck
-        run: npm run typecheck
-
-      - name: Run lock-preflight spec
-        run: npx tsx template/scripts/lock-preflight.test.mts
-
-      - name: Run skills-map spec
-        run: npx tsx template/scripts/skills-map.test.mts
-
-      - name: Run sync-template spec
-        run: npx tsx template/scripts/sync-template.test.mts
-
-  smoke-test:
-    name: Distributable Fixture Smoke Test
+  repo-checks:
+    if: github.event_name != 'pull_request' || github.event.action != 'edited'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
-          node-version: 22
-          cache: 'npm'
-
-      - name: Install dependencies
+          node-version-file: .nvmrc
+      - name: Install devDependencies with committed lock
         run: npm ci
+      - name: Run unified repository checks
+        run: node scripts/check.mts
 
-      - name: Run fixture smoke test
-        run: npx tsx scripts/smoke-test-fixture.mts
+  skills-preflight:
+    if: github.event_name != 'pull_request' || github.event.action != 'edited'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+      - name: Skills availability preflight
+        run: node scripts/lock-preflight.mts

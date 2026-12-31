@@ -1,17 +1,15 @@
-# Publish agent HTML reports via GitHub Pages
+# ADR-0002: Publish agent HTML reports via GitHub Pages
 
-Agent session artifacts (static `index.html` folders) publish to a public GitHub Pages site from an orphan `gh-pages` branch (`reports/<yyyy-mm-dd>-<slug>/`), deployed by stock `deploy-pages` Actions, with an explicit `publish`/`unpublish` step. Chosen because it is zero-cost, zero-new-accounts, and ships as template rails so every downstream project inherits it.
+Status: accepted
 
-## Considered Options
+## Context
 
-- **Ephemeral artifact upload, no git commit** (`upload-pages-artifact` + deploy): rejected — no revertible history, custom index/unpublish logic, fiddlier agent→Actions handoff.
-- **Pages deploy-from-branch, no Actions**: rejected — no build step to regenerate the index, Jekyll interference, least control.
-- **External host (Cloudflare/Netlify/R2 direct upload)**: rejected for v1 — instant and private-capable, but needs a new account + token secret per project, violating the zero-new-accounts constraint. Revisit if reports ever need privacy or >10MB payloads.
+Agent sessions often produce static HTML folders that reviewers need to inspect without downloading zip files or setting up extra hosting accounts. Ephemeral Actions artifact uploads lose history and need custom indexing, deploy-from-branch lacks a build step to regenerate an index cleanly, and external hosts require separate accounts and tokens per repository.
+
+## Decision
+
+Publish static `index.html` report folders to an orphan `gh-pages` branch under `reports/<yyyy-mm-dd>-<slug>/`, deployed through stock GitHub Actions Pages workflows (`pages-reports.yml`) and indexed by `scripts/build-reports-index.mts` via the `publish-report` skill. Reports must stay public-safe, static, and at most 10 MB with no server code or secrets. Unpublishing deletes the folder and regenerates the index without tombstones.
 
 ## Consequences
 
-- Reports are public-safe only; the index at `reports/` enumerates all slugs (accepted per Q9).
-- Payload is a static folder with `index.html` entry, ≤10MB, no server code; agent rejects oversize instead of truncating.
-- URLs are permanent (`/<date>-<slug>/`, collision-suffixed, no `latest` alias); unpublish deletes the folder and regenerates the index, no tombstones.
-- Cost is 1–2 min Pages deploy delay and `gh-pages` branch growth; mechanism lives in `template/` (skill + workflow + index generator) so the repo dogfoods what downstream projects get. `CONTEXT.md` unchanged — downstream projects define what their own "report" means.
-- The rails split by what travels: the payload (skill, generator, workflow, seed pointer) is guaranteed by every render path (`bootstrap` copies `template/scripts/skills/*` verbatim; `adopt`/`sync` map the rest); repo-settings and environment rails (Pages toggle, `origin`, gh token + admin) never travel — the skill's preflight stops the human with exact fixes at first publish.
+Every repository gets zero-cost permanent report URLs with zero new hosting accounts, at the trade-off of public-only visibility, a one to two minute Pages deploy delay, and `gh-pages` branch growth. Revisit external hosting only if a downstream project requires private authenticated reports or payloads larger than 10 MB.

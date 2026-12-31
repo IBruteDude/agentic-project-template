@@ -1,0 +1,795 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-26T07:50:34.073Z",
+  "vendors": [
+    {
+      "source": "addyosmani/agent-skills",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commitDate": "2026-12-22",
+      "skills": [
+        {
+          "name": "accessibility-engineering",
+          "path": "skills/accessibility-engineering/SKILL.md",
+          "hash": "9e7325a8fa085626e4bd459498293431cba202a064dcf6250942f49ed8ae475e",
+          "deprecated": false
+        },
+        {
+          "name": "api-and-interface-design",
+          "path": "skills/api-and-interface-design/SKILL.md",
+          "hash": "c7c4f1a3e1a52426e7f6c539f170fd4e285948f179cb784c4e13ca4c10cba200",
+          "deprecated": false
+        },
+        {
+          "name": "browser-testing-with-devtools",
+          "path": "skills/browser-testing-with-devtools/SKILL.md",
+          "hash": "5a4bb5448f1abbc693ecc6521a28688c4039ad84a3cd51111dfed1b9be8e4852",
+          "deprecated": false
+        },
+        {
+          "name": "ci-cd-and-automation",
+          "path": "skills/ci-cd-and-automation/SKILL.md",
+          "hash": "8d7a53d810223af93c5e5d6b7fe30e49abc760e11134849a6cd4ad7b727ba2e1",
+          "deprecated": false
+        },
+        {
+          "name": "code-review-and-quality",
+          "path": "skills/code-review-and-quality/SKILL.md",
+          "hash": "ccb3124b9ab127198bc486f9eee698633dd5edd3e0e02237f64c69e1766c173b",
+          "deprecated": false
+        },
+        {
+          "name": "code-simplification",
+          "path": "skills/code-simplification/SKILL.md",
+          "hash": "48e59225ea45232623e47d35d4ac6028fb2f37a9fbbc0563313d67bab448f664",
+          "deprecated": false
+        },
+        {
+          "name": "constraint-driven-development",
+          "path": "skills/constraint-driven-development/SKILL.md",
+          "hash": "c8e379a9fbcde02f2efa24c15fe535814ca41032e370e6c362f3e03bc7573c68",
+          "deprecated": false
+        },
+        {
+          "name": "context-engineering",
+          "path": "skills/context-engineering/SKILL.md",
+          "hash": "d1af637ac3522d99099eb4b52a1eb90d4aa5ed9342d829288dfc7a4e8ef2b5e8",
+          "deprecated": false
+        },
+        {
+          "name": "debugging-and-error-recovery",
+          "path": "skills/debugging-and-error-recovery/SKILL.md",
+          "hash": "d01444d8e77e23ad4b9a390d77f24c039f5441e1f3d18baedbda8fce54994269",
+          "deprecated": false
+        },
+        {
+          "name": "deprecation-and-migration",
+          "path": "skills/deprecation-and-migration/SKILL.md",
+          "hash": "1cc07f3ce6b9f128cb746bd20f15e9197c4a2b7bf6a6fe53463e0e00a36bbc54",
+          "deprecated": false
+        },
+        {
+          "name": "documentation-and-adrs",
+          "path": "skills/documentation-and-adrs/SKILL.md",
+          "hash": "893023c3ae9f2092950fdf39344a43bfb245f86018af312c86b0db0d8878762d",
+          "deprecated": false
+        },
+        {
+          "name": "doubt-driven-development",
+          "path": "skills/doubt-driven-development/SKILL.md",
+          "hash": "3369c97f3c95f4bec25a956d54b86b19241e2dcf93b8f1c83bdc5bd2c07351b6",
+          "deprecated": false
+        },
+        {
+          "name": "frontend-ui-engineering",
+          "path": "skills/frontend-ui-engineering/SKILL.md",
+          "hash": "90c4d59a0688d95873431aa6ed2c4b428578ee5923e4c8061a4afa11c80e2ee6",
+          "deprecated": false
+        },
+        {
+          "name": "git-workflow-and-versioning",
+          "path": "skills/git-workflow-and-versioning/SKILL.md",
+          "hash": "a00e8bdb4e12994975be3b36574a079d9ed5dafba96131cc9100526b79b874a5",
+          "deprecated": false
+        },
+        {
+          "name": "idea-refine",
+          "path": "skills/idea-refine/SKILL.md",
+          "hash": "f93acea3b4a197e2fda976bc9b7aa1aafedfd819fe190c7b33e70eaf745820fb",
+          "deprecated": false
+        },
+        {
+          "name": "incremental-implementation",
+          "path": "skills/incremental-implementation/SKILL.md",
+          "hash": "0d61dbaaa3a1222ea1cd7b497f65694c793b256b7f82d227b856cde25057ebfa",
+          "deprecated": false
+        },
+        {
+          "name": "interview-me",
+          "path": "skills/interview-me/SKILL.md",
+          "hash": "68615337944c1d56cd9db6b934e247ff1d67600dd9db3d41cc9bf7236b9d986c",
+          "deprecated": false
+        },
+        {
+          "name": "observability-and-instrumentation",
+          "path": "skills/observability-and-instrumentation/SKILL.md",
+          "hash": "3720071b84c8ee80bd5649dbc66da14a5a7b94262c672ca56bcb5b7480b463c4",
+          "deprecated": false
+        },
+        {
+          "name": "performance-optimization",
+          "path": "skills/performance-optimization/SKILL.md",
+          "hash": "64374f391b405b10ade944ee223c1145942f1dd3ef088d5502da5c7d0d6a0a97",
+          "deprecated": false
+        },
+        {
+          "name": "planning-and-task-breakdown",
+          "path": "skills/planning-and-task-breakdown/SKILL.md",
+          "hash": "fcce61a29cf1364e78761639c0eaddd97c033e64531749f62b000c9d0a257f21",
+          "deprecated": false
+        },
+        {
+          "name": "security-and-hardening",
+          "path": "skills/security-and-hardening/SKILL.md",
+          "hash": "c63bd277409dea8d7fc37112a5f0b7dd8883441966a95c1a1888ab10fc1c46b7",
+          "deprecated": false
+        },
+        {
+          "name": "shipping-and-launch",
+          "path": "skills/shipping-and-launch/SKILL.md",
+          "hash": "2c9606fb7551871896280b9ab2fcc4349bfabeefd7284fe920dc788fcd026d59",
+          "deprecated": false
+        },
+        {
+          "name": "source-driven-development",
+          "path": "skills/source-driven-development/SKILL.md",
+          "hash": "7ea94f5b906ddc3d02ee198fe73aa255b1b15cc2c5af3cc85147d4f2e86a0781",
+          "deprecated": false
+        },
+        {
+          "name": "spec-driven-development",
+          "path": "skills/spec-driven-development/SKILL.md",
+          "hash": "2bac81239120208ee153811fd9a3562610f4c8ecd66246c47a15d3bd4bb595f8",
+          "deprecated": false
+        },
+        {
+          "name": "test-driven-development",
+          "path": "skills/test-driven-development/SKILL.md",
+          "hash": "638503f5e035f15f4828a49a3fa4b1441f053e165392e76df547cb0ac8c24438",
+          "deprecated": false
+        },
+        {
+          "name": "using-agent-skills",
+          "path": "skills/using-agent-skills/SKILL.md",
+          "hash": "741fa4facdd7970231184d621f4c5eaa5c52dedc3cf53e87b25f9daf4873d2cc",
+          "deprecated": false
+        }
+      ]
+    },
+    {
+      "source": "backnotprop/pstack",
+      "commit": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
+      "commitDate": "2026-12-24",
+      "skills": [
+        {
+          "name": "reproduce-and-fix-issues",
+          "path": "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
+          "hash": "d4970463fa61cf205d5d632c91bbad9d9cf5a874e646696146ed1a0eef178acc",
+          "deprecated": false
+        },
+        {
+          "name": "setup-benny",
+          "path": "automations/benny/skills/setup-benny/SKILL.md",
+          "hash": "69166e004fd52272df782ced51aefba12d635ad9b3b11ef26dc3af20e64e9a9e",
+          "deprecated": false
+        },
+        {
+          "name": "triage-issue-reports",
+          "path": "automations/benny/skills/triage-issue-reports/SKILL.md",
+          "hash": "2bab7f7ba9b863921ea52f50482c57638bdc21ad44972db3dfd33ba8a02da0ba",
+          "deprecated": false
+        },
+        {
+          "name": "architect",
+          "path": "skills/architect/SKILL.md",
+          "hash": "54a9011efab913c311ebc54b1ba8f8832c0c36fe4d3d8cd17cf4876ffe7c9b63",
+          "deprecated": false
+        },
+        {
+          "name": "arena",
+          "path": "skills/arena/SKILL.md",
+          "hash": "4c7741116d3cdba8ccc382034743351d2ac98ee28fc7bae54493f704fabedf72",
+          "deprecated": false
+        },
+        {
+          "name": "automate-me",
+          "path": "skills/automate-me/SKILL.md",
+          "hash": "8f8bf9304ca2f664ecaf8c031f31eb13811487f50fab2a4d316cd452ed21ec5d",
+          "deprecated": false
+        },
+        {
+          "name": "benchmark-checklist",
+          "path": "skills/benchmark-checklist/SKILL.md",
+          "hash": "d4d0364d8919c3b6e6375c0d16e0a7d1dbeb1ef5a00ea828b21b7072180d4a98",
+          "deprecated": false
+        },
+        {
+          "name": "blast-radius",
+          "path": "skills/blast-radius/SKILL.md",
+          "hash": "0757c44120a174426d00dc1d5f30dcc0c69b13e39fa406038b427aad090a915e",
+          "deprecated": false
+        },
+        {
+          "name": "bro",
+          "path": "skills/bro/SKILL.md",
+          "hash": "21e4c97e1caa40e0893625fb330715fd8e50b2983bbda4705e06fed6d111a8ef",
+          "deprecated": false
+        },
+        {
+          "name": "correct",
+          "path": "skills/correct/SKILL.md",
+          "hash": "0b186b59c59cee41abc67839a426d5b2ca2504746c9ec704d2ce1dd2414818e1",
+          "deprecated": false
+        },
+        {
+          "name": "create-formal-verification-skill",
+          "path": "skills/create-formal-verification-skill/SKILL.md",
+          "hash": "856ea049e6e5db3a5fbcf797d9d81c852c7f9de0903de0ec802ed70565e923a9",
+          "deprecated": false
+        },
+        {
+          "name": "create-verification-skill",
+          "path": "skills/create-verification-skill/SKILL.md",
+          "hash": "8922d9f88a8376171d1c267f9a5e39e8e02e645f73db2a47d634d1502e53807b",
+          "deprecated": false
+        },
+        {
+          "name": "figure-it-out",
+          "path": "skills/figure-it-out/SKILL.md",
+          "hash": "378e18e2fe2a9f8e119a807a3fd532a9d14b8c1670111486282ec7a92dbefb01",
+          "deprecated": false
+        },
+        {
+          "name": "how",
+          "path": "skills/how/SKILL.md",
+          "hash": "0ac9c6e5c4a04211256cb30dfda2a1ef2516a01c617d026a6ec397ce3a32206b",
+          "deprecated": false
+        },
+        {
+          "name": "in-your-own-words",
+          "path": "skills/in-your-own-words/SKILL.md",
+          "hash": "017efd169f3531506fe94b9d867ebfe7ffbca3674f1e380cb45e09155064b7da",
+          "deprecated": false
+        },
+        {
+          "name": "interrogate",
+          "path": "skills/interrogate/SKILL.md",
+          "hash": "c8542aad6072ba52ddbdec80ce7d5cf343c159a85e2a9cbad98180e0ec09463a",
+          "deprecated": false
+        },
+        {
+          "name": "ketchup-video",
+          "path": "skills/ketchup-video/SKILL.md",
+          "hash": "7844503cc1a3b9a4ae4faea1b763baa2e93e6b46b5a683eefad642750a5f9dbf",
+          "deprecated": false
+        },
+        {
+          "name": "ketchup",
+          "path": "skills/ketchup/SKILL.md",
+          "hash": "1571f974193a6651751dfa5314dedd63166f7d2a1097acf91d5c3f3fb6f80f8a",
+          "deprecated": false
+        },
+        {
+          "name": "maintain-formal-verification-skill",
+          "path": "skills/maintain-formal-verification-skill/SKILL.md",
+          "hash": "b981ab979162b8c859b9d37896c8b3a43964830c838ddb526eca020a436c845f",
+          "deprecated": false
+        },
+        {
+          "name": "maintain-verification-skill",
+          "path": "skills/maintain-verification-skill/SKILL.md",
+          "hash": "da23f8f80fb3730279fcc332fd9c30327f28889ee7bc71391b9dcaccf77f04bd",
+          "deprecated": false
+        },
+        {
+          "name": "make-bot-ui",
+          "path": "skills/make-bot-ui/SKILL.md",
+          "hash": "fc98c1c85272f03ef9f5d376915a2fbd85cd760e99f69f5d55e9fdad4a77a777",
+          "deprecated": false
+        },
+        {
+          "name": "no-comments",
+          "path": "skills/no-comments/SKILL.md",
+          "hash": "db76bb1fb48014940b1f21d042077e85e0b317427e8184306b224414bd258c98",
+          "deprecated": false
+        },
+        {
+          "name": "no-prose",
+          "path": "skills/no-prose/SKILL.md",
+          "hash": "688a97aec81540eb19c38c1824ea437eb0a0f7aa0e1b83c509ba2ceae5119466",
+          "deprecated": false
+        },
+        {
+          "name": "poteto-help",
+          "path": "skills/poteto-help/SKILL.md",
+          "hash": "d95e8fa6883e0ccfedfacc036567d7adbc11d2f68d2e31b4aee29b0cf5741587",
+          "deprecated": false
+        },
+        {
+          "name": "poteto-mode",
+          "path": "skills/poteto-mode/SKILL.md",
+          "hash": "64f6fa408b37199c57ba6d970286077ae69655eac918a37cbef18e14a06b1ae3",
+          "deprecated": false
+        },
+        {
+          "name": "principle-attack-the-premise",
+          "path": "skills/principle-attack-the-premise/SKILL.md",
+          "hash": "8247607eddf184e93da04d666131c069ab64ae58c5b439d66533d2e0cd23b716",
+          "deprecated": false
+        },
+        {
+          "name": "principle-boundary-discipline",
+          "path": "skills/principle-boundary-discipline/SKILL.md",
+          "hash": "883ae4cd417f71a921fad3c97d43ee300c8fdc21e7b2ac93fca5d6ebf8dd88cb",
+          "deprecated": false
+        },
+        {
+          "name": "principle-build-the-lever",
+          "path": "skills/principle-build-the-lever/SKILL.md",
+          "hash": "99da553452c76126b2041e4cce3c2210a3c913d44303dbfc23a4debaf9450dab",
+          "deprecated": false
+        },
+        {
+          "name": "principle-encode-lessons-in-structure",
+          "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+          "hash": "1f4ea0f830c5730c0516017dafdebe76d3f8dcff5534d3c80ee3bf9dbf7b73e6",
+          "deprecated": false
+        },
+        {
+          "name": "principle-exhaust-the-design-space",
+          "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+          "hash": "e9d7f5020b9ef9325f52b866d8d944741732ffe9c08f5b606ea6d0ad9e256755",
+          "deprecated": false
+        },
+        {
+          "name": "principle-experience-first",
+          "path": "skills/principle-experience-first/SKILL.md",
+          "hash": "977d921716ca2e556386e6bfc3da284588ba9f294578b931a51c1eb932e49b6e",
+          "deprecated": false
+        },
+        {
+          "name": "principle-explain-the-number",
+          "path": "skills/principle-explain-the-number/SKILL.md",
+          "hash": "2dbbf3295e8882b8f52c33a762dd595e12839f63e95bf2135ba54c33de7d0626",
+          "deprecated": false
+        },
+        {
+          "name": "principle-fix-root-causes",
+          "path": "skills/principle-fix-root-causes/SKILL.md",
+          "hash": "b73f073ddf94b8a98da7dd968f9b5125511da1df989d83a8a4c8d1df5de4c7c8",
+          "deprecated": false
+        },
+        {
+          "name": "principle-foundational-thinking",
+          "path": "skills/principle-foundational-thinking/SKILL.md",
+          "hash": "2e616d5629d78c5d2b6bcd1a34f0ce0db889f412bd8dc60fe169624e4c857d0f",
+          "deprecated": false
+        },
+        {
+          "name": "principle-guard-the-context-window",
+          "path": "skills/principle-guard-the-context-window/SKILL.md",
+          "hash": "cdbffed62d6e1d53104873fca051b27239baa9b03dbc5334cc3e72ea83760f83",
+          "deprecated": false
+        },
+        {
+          "name": "principle-laziness-protocol",
+          "path": "skills/principle-laziness-protocol/SKILL.md",
+          "hash": "6decee2b4379c11a39642b0217ebbb530b991cac0dddadf64bdb6d6f0d0aeb1e",
+          "deprecated": false
+        },
+        {
+          "name": "principle-make-operations-idempotent",
+          "path": "skills/principle-make-operations-idempotent/SKILL.md",
+          "hash": "7fc3f1a379e45bb75cbc39c3a7376c79b01623ab66c5cddfc69dc3aa0f0b9449",
+          "deprecated": false
+        },
+        {
+          "name": "principle-migrate-callers-then-delete-legacy-apis",
+          "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+          "hash": "426dc3bd9aa16f230435917c9c18f2f807f42690eb399ddbc8fcdac379d94e46",
+          "deprecated": false
+        },
+        {
+          "name": "principle-minimize-reader-load",
+          "path": "skills/principle-minimize-reader-load/SKILL.md",
+          "hash": "3ce5f30b3fd0f468f3942a8ddd4adfa5a95a966fd3f00947cc88a0ffb514b905",
+          "deprecated": false
+        },
+        {
+          "name": "principle-model-the-domain",
+          "path": "skills/principle-model-the-domain/SKILL.md",
+          "hash": "da6249b9bbeeab1cd3121a3e9da93afad78df31f19c0269e937b7a1df09eda06",
+          "deprecated": false
+        },
+        {
+          "name": "principle-never-block-on-the-human",
+          "path": "skills/principle-never-block-on-the-human/SKILL.md",
+          "hash": "cd7629eb704fa2498cf0571e58d00a74539bfe823a438995e06d67ff05ef497c",
+          "deprecated": false
+        },
+        {
+          "name": "principle-outcome-oriented-execution",
+          "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+          "hash": "60f6d1a8cd883552300e0a09082b0994384f20cbcc8c9fbf2ccbc0b778e244ea",
+          "deprecated": false
+        },
+        {
+          "name": "principle-prove-it-works",
+          "path": "skills/principle-prove-it-works/SKILL.md",
+          "hash": "6b8cb78358692d4a89ed278de466e590fb22511c4df1fb4b88b1c59a3d3be54f",
+          "deprecated": false
+        },
+        {
+          "name": "principle-redesign-from-first-principles",
+          "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+          "hash": "3f6927dca31ead47a61063ad096d984095db9501b97c86aa5d0c84dff0cc6ed4",
+          "deprecated": false
+        },
+        {
+          "name": "principle-separate-before-serializing-shared-state",
+          "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+          "hash": "d21d58ca23ca837ef94f93c6d0d7d6647495c680afad0fc05a03d950b1845885",
+          "deprecated": false
+        },
+        {
+          "name": "principle-sequence-verifiable-units",
+          "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+          "hash": "a45fa592a4871e33c097be8c062ce1e895ea4905b9ed889e7d3717e970a497b2",
+          "deprecated": false
+        },
+        {
+          "name": "principle-subtract-before-you-add",
+          "path": "skills/principle-subtract-before-you-add/SKILL.md",
+          "hash": "a8a3552d69233ac81f89d6e23a5d41fc8e5aaf9f9340fd97f18cb62536b4725c",
+          "deprecated": false
+        },
+        {
+          "name": "principle-test-behavior-not-implementation",
+          "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+          "hash": "0b436fc397a24b127e26f9db296517f1fd5c2d4ee110dcead633b52f78ef2254",
+          "deprecated": false
+        },
+        {
+          "name": "principle-type-system-discipline",
+          "path": "skills/principle-type-system-discipline/SKILL.md",
+          "hash": "5fb7002fbacc549dfca0e7bc86f37d09dd6976f79ac2999b69fdb06f7fdcb9d4",
+          "deprecated": false
+        },
+        {
+          "name": "recall",
+          "path": "skills/recall/SKILL.md",
+          "hash": "3f067e412454d379df323d53beea917d87def76e273ed852f47d4ed780a9f3ec",
+          "deprecated": false
+        },
+        {
+          "name": "reflect",
+          "path": "skills/reflect/SKILL.md",
+          "hash": "300078c383d29d2217cb298c09c51d45bebafb6c0dff6f874eaebc43891e2d1c",
+          "deprecated": false
+        },
+        {
+          "name": "reframe",
+          "path": "skills/reframe/SKILL.md",
+          "hash": "0279e43151b01cba78028639d9333d82c6f84c19ae211c2e80076f87f493516c",
+          "deprecated": false
+        },
+        {
+          "name": "setup-pstack",
+          "path": "skills/setup-pstack/SKILL.md",
+          "hash": "3d1062a06af997af3ba7002c60b67da020dc79631cd12fae3d5cee63191f73f0",
+          "deprecated": false
+        },
+        {
+          "name": "sharpen",
+          "path": "skills/sharpen/SKILL.md",
+          "hash": "242229b951432870ae909a52dabefd5114573f33ff6dd027b3aae632a8594969",
+          "deprecated": false
+        },
+        {
+          "name": "show-me-your-work",
+          "path": "skills/show-me-your-work/SKILL.md",
+          "hash": "f0d5b81697da7dd65c5ba90a1c4cbfce8f0549f052b7350ec57e39f5e7e680f9",
+          "deprecated": false
+        },
+        {
+          "name": "statechart",
+          "path": "skills/statechart/SKILL.md",
+          "hash": "4bcea6bcb38ec836b07eed1bac7b60da8641325d9f97840883f0bf7697b49233",
+          "deprecated": false
+        },
+        {
+          "name": "swarm",
+          "path": "skills/swarm/SKILL.md",
+          "hash": "048d35b41053860ba73ad6e28349c3d4ed488d118f1e2f5c42d5795b98e09dc5",
+          "deprecated": false
+        },
+        {
+          "name": "tdd",
+          "path": "skills/tdd/SKILL.md",
+          "hash": "83c8ff243380c44fc9556548553a4d87ab49af28e5eb1463a7c0d5aec24f3d04",
+          "deprecated": false
+        },
+        {
+          "name": "teach",
+          "path": "skills/teach/SKILL.md",
+          "hash": "1e6a792c0b5792eb8f0479bc3e7f78d93744c8952eb1f1d9433ea73ce2175a9e",
+          "deprecated": false
+        },
+        {
+          "name": "technical-writing",
+          "path": "skills/technical-writing/SKILL.md",
+          "hash": "ebeec7ee6cb38d76fa458ebbb22920e8e1119b163432370bf7c7cd74006c5495",
+          "deprecated": false
+        },
+        {
+          "name": "typescript-best-practices",
+          "path": "skills/typescript-best-practices/SKILL.md",
+          "hash": "564c9de7156671d091801311af1bff19dabdcac091d1b159a1a82b8f2f5712d6",
+          "deprecated": false
+        },
+        {
+          "name": "unslop",
+          "path": "skills/unslop/SKILL.md",
+          "hash": "16b4c6af803d25028b40af775bc42a1c9ce85c741c7d117054c781f8e40d6f47",
+          "deprecated": false
+        },
+        {
+          "name": "why",
+          "path": "skills/why/SKILL.md",
+          "hash": "74808a284f2e6116721fb43aeb99ab61179291c517f07fb3282107c5be0591c5",
+          "deprecated": false
+        }
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "commitDate": "2026-12-23",
+      "skills": [
+        {
+          "name": "ask-matt",
+          "path": "skills/engineering/ask-matt/SKILL.md",
+          "hash": "e653ea2535f029528ffbc15f3380a530b860c330dcae274199b4132b2adcd877",
+          "deprecated": false
+        },
+        {
+          "name": "code-review",
+          "path": "skills/engineering/code-review/SKILL.md",
+          "hash": "1bcd7a01fbe7aac807def8ae9248b2c30ee8ccf0c4b66971de1b2f44eb8fcd9f",
+          "deprecated": false
+        },
+        {
+          "name": "codebase-design",
+          "path": "skills/engineering/codebase-design/SKILL.md",
+          "hash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8",
+          "deprecated": false
+        },
+        {
+          "name": "diagnosing-bugs",
+          "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+          "hash": "87c78ae966e591f9ceb177789cc5cc9de69277cd26679ffd36ca5300f430d513",
+          "deprecated": false
+        },
+        {
+          "name": "domain-modeling",
+          "path": "skills/engineering/domain-modeling/SKILL.md",
+          "hash": "e528181cc3ef908ba6267c47ec9877d4ac904fa5e74e7fdd106d4b067a687116",
+          "deprecated": false
+        },
+        {
+          "name": "grill-with-docs",
+          "path": "skills/engineering/grill-with-docs/SKILL.md",
+          "hash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8",
+          "deprecated": false
+        },
+        {
+          "name": "implement-spec",
+          "path": "skills/engineering/implement-spec/SKILL.md",
+          "hash": "e7c9931a6b11f437d035be6138870be99e924ff717b5c568e80b4252cf316a2e",
+          "deprecated": false
+        },
+        {
+          "name": "implement",
+          "path": "skills/engineering/implement/SKILL.md",
+          "hash": "abe188a500831f368a485445255512b072da7c136d9be3ff3bc20c23b6109ee8",
+          "deprecated": false
+        },
+        {
+          "name": "improve-codebase-architecture",
+          "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+          "hash": "ba3c687d1f7e318ce14494332edac52d2ee8acc79ed5026b2772ee2fbc4212d3",
+          "deprecated": false
+        },
+        {
+          "name": "pr",
+          "path": "skills/engineering/pr/SKILL.md",
+          "hash": "a66195583d0f9323004cdd4da169f93449071f29023671f3e31a916e740f6861",
+          "deprecated": false
+        },
+        {
+          "name": "prototype",
+          "path": "skills/engineering/prototype/SKILL.md",
+          "hash": "3401d13909707b567ebffae8759651699929ab1a4a771b71a2de9730712c6361",
+          "deprecated": false
+        },
+        {
+          "name": "research",
+          "path": "skills/engineering/research/SKILL.md",
+          "hash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5",
+          "deprecated": false
+        },
+        {
+          "name": "retro",
+          "path": "skills/engineering/retro/SKILL.md",
+          "hash": "b8a9784599cae6ee8fcb214ae02ed857a1b36503ea1bc82bbe9fd8c149a87aaf",
+          "deprecated": false
+        },
+        {
+          "name": "setup-matt-pocock-skills",
+          "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+          "hash": "9374516d587925001361f819bf849fbd023255deaf8b0b33d1e26fc2f1b50d05",
+          "deprecated": false
+        },
+        {
+          "name": "tdd",
+          "path": "skills/engineering/tdd/SKILL.md",
+          "hash": "bffd3030bb0bf970d839dbff3e643492a45932d2a33e61edc8f193f4f69159a1",
+          "deprecated": false
+        },
+        {
+          "name": "to-spec",
+          "path": "skills/engineering/to-spec/SKILL.md",
+          "hash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda",
+          "deprecated": false
+        },
+        {
+          "name": "to-tickets",
+          "path": "skills/engineering/to-tickets/SKILL.md",
+          "hash": "47fd8213fdeb06518742443d9acee53deeded22572a88d8528dfca523234503b",
+          "deprecated": false
+        },
+        {
+          "name": "triage",
+          "path": "skills/engineering/triage/SKILL.md",
+          "hash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb",
+          "deprecated": false
+        },
+        {
+          "name": "wayfinder",
+          "path": "skills/engineering/wayfinder/SKILL.md",
+          "hash": "06a01b840b54691c52a158e4f6da070eb7442743c6c7bb202ad39b5ccf312c10",
+          "deprecated": false
+        },
+        {
+          "name": "wizard",
+          "path": "skills/engineering/wizard/SKILL.md",
+          "hash": "54d1fd71fbe6492a4c9ad929804cbccb4ba26564229b47d5b29e321513aced41",
+          "deprecated": false
+        },
+        {
+          "name": "claude-handoff",
+          "path": "skills/in-progress/claude-handoff/SKILL.md",
+          "hash": "e903af941877ac195671a1eff550ba42266f5f5a4028ebeae4cd1fec82b88dd4",
+          "deprecated": false
+        },
+        {
+          "name": "ea",
+          "path": "skills/in-progress/ea/SKILL.md",
+          "hash": "ca8c051cb179efc66d625c90d5717b2c6366b36ec4b4426496adb3b104e93ed9",
+          "deprecated": false
+        },
+        {
+          "name": "loop-me",
+          "path": "skills/in-progress/loop-me/SKILL.md",
+          "hash": "5dac8f9919f3e1a528a4f1f00db07c81c3e6092e706376d81c697d16422ab163",
+          "deprecated": false
+        },
+        {
+          "name": "perfect-docs",
+          "path": "skills/in-progress/perfect-docs/SKILL.md",
+          "hash": "6221bc87297bacbee693f46d6bb081b5e385ede64017c66a6b40dddddf4ffddf",
+          "deprecated": false
+        },
+        {
+          "name": "setup-ts-deep-modules",
+          "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+          "hash": "db1f7951906bd93cef6fc2ce27158c8091f479fdd85ce306173c3e91f926b352",
+          "deprecated": false
+        },
+        {
+          "name": "software-factory",
+          "path": "skills/in-progress/software-factory/SKILL.md",
+          "hash": "2b1ea5b8cd7d5c122f1503c71326a231791908d4f0aa107f1cec57bb6255e118",
+          "deprecated": false
+        },
+        {
+          "name": "writing-beats",
+          "path": "skills/in-progress/writing-beats/SKILL.md",
+          "hash": "5af3ce4383f995c76a4780b3d3029af8e9c69aa1a44d57a6c8bc13a820836b8a",
+          "deprecated": false
+        },
+        {
+          "name": "writing-fragments",
+          "path": "skills/in-progress/writing-fragments/SKILL.md",
+          "hash": "00d286876c139f3f764e5021923f632c785dba1eb2fd7afdd9f44854a12772d2",
+          "deprecated": false
+        },
+        {
+          "name": "writing-shape",
+          "path": "skills/in-progress/writing-shape/SKILL.md",
+          "hash": "7e06f4ca8a96c83b5b9a540c0279e998ba449e74586c77d44f9b8183c1bd8ef8",
+          "deprecated": false
+        },
+        {
+          "name": "git-guardrails-claude-code",
+          "path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+          "hash": "7aa92e9d469c6cd0b24ed8accb2e4be681c44c1524d71604c06b4055b7b56482",
+          "deprecated": false
+        },
+        {
+          "name": "migrate-to-shoehorn",
+          "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+          "hash": "a63549df6d5b5c6595029f8c504ccf31a12f01312f03db70da4b45cb10ba5ca8",
+          "deprecated": false
+        },
+        {
+          "name": "scaffold-exercises",
+          "path": "skills/misc/scaffold-exercises/SKILL.md",
+          "hash": "019bbcc250992c776244aa1c818aed4015364f65bb9d1dbfd3bef9bae196b065",
+          "deprecated": false
+        },
+        {
+          "name": "grill-me",
+          "path": "skills/productivity/grill-me/SKILL.md",
+          "hash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+          "deprecated": false
+        },
+        {
+          "name": "grilling",
+          "path": "skills/productivity/grilling/SKILL.md",
+          "hash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+          "deprecated": false
+        },
+        {
+          "name": "handoff",
+          "path": "skills/productivity/handoff/SKILL.md",
+          "hash": "1b0bcb3a4fc86b2fd3ced50146d519ae7a244097b56c9ae5c806e81654fddafb",
+          "deprecated": false
+        },
+        {
+          "name": "teach",
+          "path": "skills/productivity/teach/SKILL.md",
+          "hash": "6bc7be78af568fde6118b80731e3499ce6a7ee031ecb8c135218dbb26406dee0",
+          "deprecated": false
+        },
+        {
+          "name": "to-questionnaire",
+          "path": "skills/productivity/to-questionnaire/SKILL.md",
+          "hash": "0bcb2b31a45a3d176daa07c16d6532ee7819b802de081090c3fa856702767b13",
+          "deprecated": false
+        },
+        {
+          "name": "wait-what",
+          "path": "skills/productivity/wait-what/SKILL.md",
+          "hash": "70c9bf9f5a84b6849760f9492f569d5aa12307a0310323fde5f583144730c26c",
+          "deprecated": false
+        },
+        {
+          "name": "writing-for-agents",
+          "path": "skills/productivity/writing-for-agents/SKILL.md",
+          "hash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
+          "deprecated": false
+        }
+      ]
+    }
+  ]
+}
